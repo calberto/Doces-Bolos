@@ -1,4 +1,5 @@
-/* Doces da Jacy Figueiredo — rosa e creme, pensado primeiro para o celular */
+/* Modelo de site para confeitarias, pensado primeiro para o celular.
+   As cores e fontes são trocadas em dados.js; não precisa editar aqui. */
 :root {
   --creme: #fff8ef;
   --creme-escuro: #f6ead8;
@@ -10,7 +11,9 @@
   --texto: #4a3a38;
   --verde-whats: #1fa855;
   --raio: 22px;
-  --sombra: 0 8px 24px rgba(184, 50, 95, .12);
+  --sombra: 0 8px 24px rgba(0, 0, 0, .08);
+  --fonte-titulos: "Fredoka";
+  --fonte-texto: "Nunito";
 }
 
 * { box-sizing: border-box; }
@@ -19,7 +22,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 72px; }
 
 body {
   margin: 0;
-  font-family: "Nunito", system-ui, sans-serif;
+  font-family: var(--fonte-texto), system-ui, sans-serif;
   font-size: 1.0625rem;
   line-height: 1.6;
   color: var(--texto);
@@ -27,7 +30,7 @@ body {
 }
 
 h1, h2, h3, .marca {
-  font-family: "Fredoka", "Nunito", sans-serif;
+  font-family: var(--fonte-titulos), var(--fonte-texto), sans-serif;
   color: var(--chocolate);
   line-height: 1.15;
   margin: 0 0 .5em;
@@ -44,7 +47,7 @@ a { color: var(--rosa-fundo); }
   position: sticky; top: 0; z-index: 10;
   display: flex; align-items: center; justify-content: space-between; gap: 1rem;
   padding: .7rem 1.25rem;
-  background: rgba(255, 248, 239, .92);
+  background: color-mix(in srgb, var(--creme) 92%, transparent);
   backdrop-filter: blur(8px);
   border-bottom: 2px dashed var(--rosa);
 }
@@ -128,7 +131,7 @@ a:focus-visible, .btn:focus-visible { outline: 3px solid var(--rosa-forte); outl
   padding: .2rem .7rem; border-radius: 999px;
 }
 .preco-linha { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
-.preco { font-family: "Fredoka", sans-serif; font-size: 1.6rem; font-weight: 600; color: var(--rosa-fundo); }
+.preco { font-family: var(--fonte-titulos), sans-serif; font-size: 1.6rem; font-weight: 600; color: var(--rosa-fundo); }
 .preco small { font-size: .95rem; color: var(--texto); font-weight: 500; }
 .pedir {
   display: inline-flex; align-items: center; min-height: 44px;
@@ -169,7 +172,7 @@ a:focus-visible, .btn:focus-visible { outline: 3px solid var(--rosa-forte); outl
 .passos li::before {
   content: counter(passo);
   display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%;
-  background: var(--rosa-forte); color: #fff; font-family: "Fredoka", sans-serif; font-size: 1.3rem; font-weight: 600;
+  background: var(--rosa-forte); color: #fff; font-family: var(--fonte-titulos), sans-serif; font-size: 1.3rem; font-weight: 600;
 }
 
 /* Rodapé */
