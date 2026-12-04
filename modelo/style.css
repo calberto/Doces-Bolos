@@ -142,6 +142,8 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--rosa-forte); ou
 .sobre-foto img {
   width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 50%;
   border: 8px solid #fff; box-shadow: var(--sombra);
+  /* aparece atrás de fotos com fundo transparente (ex.: pessoa recortada) */
+  background: radial-gradient(ellipse 80% 60% at 50% 100%, var(--rosa-claro) 0 60%, transparent 61%), var(--rosa);
 }
 .sobre-texto h2 { font-size: clamp(1.6rem, 5vw, 2.2rem); }
 .sobre-texto h2 em { display: block; }

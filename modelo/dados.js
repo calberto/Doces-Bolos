@@ -68,8 +68,8 @@ window.CONFEITARIA = {
       { icone: "🍓", texto: "Ingredientes frescos" }
     ],
     imagem: {
-      arquivo: "img/mesa-festa",
-      alt: "Mesa de festa com bolo decorado com flores de chantilly, morangos e mirtilos, cupcakes, macarons, trufas e mini quiches"
+      arquivo: "img/sobre-confeiteira",   // foto quadrada; em .webp pode ter fundo transparente
+      alt: "A confeiteira sorrindo, de óculos escuros, camisa branca e jaqueta preta"
     }
   },
 
