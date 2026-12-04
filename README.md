@@ -8,15 +8,13 @@ Site de uma página para confeitarias que vendem por encomenda no WhatsApp. O me
   - `dados.js`: **o único arquivo que se edita** (nome, WhatsApp, cores, fontes, textos, cardápio, depoimentos, fotos).
   - `index.html`, `style.css`, `site.js`: estrutura, visual e montagem da página. Não precisam ser editados.
   - `img/`: fotos em WebP com JPG de reserva, em 800 e 1600 px.
+- `ferramentas/preparar_fotos.py`: cria as 4 versões de cada foto que o site usa.
 - `demos/`: três confeitarias fictícias com estilos diferentes, para mostrar a clientes (veja `demos/README.md`).
 
-## Criar o site de uma nova cliente (resumo)
-1. Copie a pasta `modelo/` inteira com o nome da cliente.
-2. Abra `dados.js` e troque os dados (os comentários no topo explicam cada campo).
-3. Coloque as fotos da cliente em `img/` seguindo o padrão `nome-800.jpg`, `nome-1600.jpg` (e as versões `.webp`).
-4. Abra o `index.html` no navegador para conferir.
+## Criar o site de uma nova cliente
+Siga o [passo a passo completo](NOVO-CLIENTE.md): o que pedir à cliente, como preparar as fotos, preencher o `dados.js`, conferir, publicar grátis no GitHub Pages e ligar um domínio próprio.
 
-Um passo a passo completo, com publicação no GitHub Pages, virá numa próxima etapa.
+Resumo: copie a pasta `modelo/`, rode `ferramentas/preparar_fotos.py` nas fotos dela, edite o `dados.js` e publique.
 
 ## Como ver
 Abra `modelo/index.html` ou `demos/<nome>/index.html` no navegador. Não precisa de servidor nem de instalação.
