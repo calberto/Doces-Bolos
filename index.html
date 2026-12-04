@@ -2,9 +2,182 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
-  <title>Doces&amp;Bolos</title>
-  <!-- Provisório: leva ao site modelo até a página de venda ficar pronta. -->
-  <meta http-equiv="refresh" content="0; url=modelo/">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--
+    PÁGINA DE VENDA DO SERVIÇO
+    Preços, planos e contato abaixo são FICTÍCIOS. Troque quando for comercializar.
+    O seu WhatsApp fica no final deste arquivo (variável MEU_WHATSAPP).
+  -->
+  <title>Doces&amp;Bolos | Site para confeitarias com pedidos pelo WhatsApp</title>
+  <meta name="description" content="Site pronto para confeiteiras: cardápio com preços, depoimentos e pedidos pelo WhatsApp. No ar em poucos dias, sem mensalidade obrigatória.">
+  <meta name="theme-color" content="#f7c6d4">
+  <meta property="og:title" content="Doces&amp;Bolos: site para a sua confeitaria">
+  <meta property="og:description" content="Cardápio, depoimentos e pedidos pelo WhatsApp, num site bonito no celular.">
+  <meta property="og:image" content="vendas/img/demo-festa-da-lu.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="vendas/vendas.css">
 </head>
-<body><p><a href="modelo/">Ver o site modelo</a></p></body>
+<body>
+
+  <header class="topo">
+    <a class="marca" href="#inicio">Doces<span>&amp;</span>Bolos</a>
+    <nav aria-label="Seções">
+      <a href="#exemplos">Exemplos</a>
+      <a href="#planos">Planos</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <p class="selo">Para confeiteiras e confeitarias</p>
+      <h1>Seu cardápio num site lindo, e os pedidos chegando no WhatsApp</h1>
+      <p class="lead">Um site de uma página, feito para o celular, com seus bolos, preços, fotos e depoimentos. A cliente escolhe o bolo, toca em "Quero este" e a mensagem já chega pronta no seu WhatsApp.</p>
+      <div class="acoes">
+        <a class="btn btn-whats js-whats" href="#" data-msg="Olá! Vi a página Doces&Bolos e quero um site para a minha confeitaria.">Quero meu site</a>
+        <a class="btn btn-claro" href="#exemplos">Ver exemplos</a>
+      </div>
+      <ul class="numeros">
+        <li><b>5 dias</b> para ficar no ar</li>
+        <li><b>100%</b> pensado para celular</li>
+        <li><b>0</b> mensalidade obrigatória</li>
+      </ul>
+    </section>
+
+    <section class="exemplos" id="exemplos">
+      <h2>Veja como fica</h2>
+      <p class="sub">Exemplos com confeitarias fictícias. O seu site sai com o seu nome, suas cores, suas fotos e seus preços.</p>
+      <div class="vitrine">
+        <a class="demo" href="demos/festa-da-lu/index.html">
+          <img src="vendas/img/demo-festa-da-lu.jpg" width="600" height="840" loading="lazy" alt="Página da Doce Festa da Lu no celular, em azul e amarelo">
+          <span><b>Festa infantil</b>Doce Festa da Lu</span>
+        </a>
+        <a class="demo" href="demos/maison-clara/index.html">
+          <img src="vendas/img/demo-maison-clara.jpg" width="600" height="840" loading="lazy" alt="Página da Maison Clara no celular, em bege e dourado">
+          <span><b>Doces finos</b>Maison Clara</span>
+        </a>
+        <a class="demo" href="demos/vo-lourdes/index.html">
+          <img src="vendas/img/demo-vo-lourdes.jpg" width="600" height="840" loading="lazy" alt="Página dos Bolos da Vó Lourdes no celular, em terracota">
+          <span><b>Bolos caseiros</b>Bolos da Vó Lourdes</span>
+        </a>
+        <a class="demo" href="modelo/index.html">
+          <img src="vendas/img/demo-bela.jpg" width="600" height="840" loading="lazy" alt="Página do Ateliê da Bela Ramos no celular, em rosa e creme">
+          <span><b>Confeitaria de bairro</b>Ateliê da Bela Ramos</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="recursos">
+      <h2>O que vem no seu site</h2>
+      <ul class="lista-recursos">
+        <li><span aria-hidden="true">📱</span><b>Feito para o celular</b>Abre rápido e fica bonito na tela onde suas clientes estão.</li>
+        <li><span aria-hidden="true">🎂</span><b>Cardápio com preços</b>Bolos, docinhos e kits, com destaque para o mais pedido.</li>
+        <li><span aria-hidden="true">💬</span><b>Pedido em um toque</b>Cada bolo tem um botão que abre o WhatsApp com a mensagem pronta.</li>
+        <li><span aria-hidden="true">⭐</span><b>Depoimentos</b>Elogios de clientes para quem chega pela primeira vez confiar.</li>
+        <li><span aria-hidden="true">🎨</span><b>Sua identidade</b>Suas cores, suas fontes, suas fotos. Nada de cara de modelo.</li>
+        <li><span aria-hidden="true">🔎</span><b>Pronto para o Google</b>Título e descrição certos para aparecer nas buscas e nos links compartilhados.</li>
+      </ul>
+    </section>
+
+    <section class="como">
+      <h2>Como funciona</h2>
+      <ol class="passos">
+        <li><span><b>Você me manda</b> o cardápio, os preços, algumas fotos e as cores que gosta.</span></li>
+        <li><span><b>Eu monto o site</b> e te mando o link para você ver no celular e pedir ajustes.</span></li>
+        <li><span><b>Seu site vai ao ar</b> com um endereço para colocar no Instagram e no status do WhatsApp.</span></li>
+      </ol>
+    </section>
+
+    <!-- PLANOS E PREÇOS FICTÍCIOS: ajuste antes de divulgar. -->
+    <section class="planos" id="planos">
+      <h2>Planos</h2>
+      <p class="sub">Pagamento único para criar o site. A manutenção é opcional.</p>
+      <div class="cards-planos">
+        <article class="plano">
+          <h3>Essencial</h3>
+          <p class="valor">R$ 390<small> pagamento único</small></p>
+          <ul>
+            <li>Site completo de uma página</li>
+            <li>Até 12 itens no cardápio</li>
+            <li>Endereço gratuito (seunome.github.io)</li>
+            <li>1 rodada de ajustes</li>
+          </ul>
+          <a class="btn btn-claro js-whats" href="#" data-msg="Olá! Tenho interesse no plano Essencial do site para confeitaria.">Escolher Essencial</a>
+        </article>
+        <article class="plano destaque">
+          <span class="tag">Mais escolhido</span>
+          <h3>Completo</h3>
+          <p class="valor">R$ 690<small> pagamento único</small></p>
+          <ul>
+            <li>Tudo do Essencial</li>
+            <li>Cardápio sem limite de itens</li>
+            <li>Domínio próprio (.com.br) no 1º ano</li>
+            <li>Tratamento das suas fotos</li>
+            <li>Cadastro no Google Meu Negócio</li>
+            <li>3 rodadas de ajustes</li>
+          </ul>
+          <a class="btn btn-whats js-whats" href="#" data-msg="Olá! Tenho interesse no plano Completo do site para confeitaria.">Escolher Completo</a>
+        </article>
+        <article class="plano">
+          <h3>Manutenção</h3>
+          <p class="valor">R$ 49<small>/mês, opcional</small></p>
+          <ul>
+            <li>Troca de preços e sabores quando precisar</li>
+            <li>Novas fotos e depoimentos</li>
+            <li>Destaques de datas especiais (Páscoa, Natal)</li>
+            <li>Cancele quando quiser</li>
+          </ul>
+          <a class="btn btn-claro js-whats" href="#" data-msg="Olá! Quero saber mais sobre a manutenção mensal do site.">Quero manutenção</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="duvidas" id="duvidas">
+      <h2>Dúvidas frequentes</h2>
+      <details>
+        <summary>Preciso entender de computador?</summary>
+        <p>Não. Você me manda as informações pelo WhatsApp e eu cuido de tudo. Depois, se quiser, eu te mostro como trocar um preço sozinha.</p>
+      </details>
+      <details>
+        <summary>Tem mensalidade?</summary>
+        <p>Não é obrigatória. O site fica hospedado de graça. A manutenção mensal é só para quem prefere que eu faça as atualizações.</p>
+      </details>
+      <details>
+        <summary>E se eu não tiver fotos boas?</summary>
+        <p>Fotos do celular com boa luz já funcionam. No plano Completo eu trato as fotos para ficarem leves e bonitas no site.</p>
+      </details>
+      <details>
+        <summary>Posso usar meu próprio endereço, tipo docesdamaria.com.br?</summary>
+        <p>Pode. O domínio .com.br custa por volta de R$ 40 por ano no Registro.br e já vem incluso no 1º ano do plano Completo.</p>
+      </details>
+      <details>
+        <summary>Em quanto tempo o site fica pronto?</summary>
+        <p>Em até 5 dias úteis depois que eu receber o cardápio, as fotos e as cores.</p>
+      </details>
+    </section>
+
+    <section class="final">
+      <h2>Vamos colocar sua confeitaria na internet?</h2>
+      <p>Me chame no WhatsApp e conte um pouco do seu trabalho. O orçamento é sem compromisso.</p>
+      <a class="btn btn-whats js-whats" href="#" data-msg="Olá! Vi a página Doces&Bolos e quero um site para a minha confeitaria.">Chamar no WhatsApp</a>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p><b>Doces&amp;Bolos</b> · Sites para confeitarias</p>
+    <p>Os exemplos desta página usam confeitarias fictícias.</p>
+  </footer>
+
+  <script>
+    // TROQUE pelo seu WhatsApp: 55 + DDD + número, só números.
+    var MEU_WHATSAPP = '5561900000000';
+    document.querySelectorAll('.js-whats').forEach(function (a) {
+      a.href = 'https://wa.me/' + MEU_WHATSAPP + '?text=' + encodeURIComponent(a.getAttribute('data-msg') || '');
+      a.target = '_blank';
+      a.rel = 'noopener';
+    });
+  </script>
+</body>
 </html>
