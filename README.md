@@ -6,7 +6,7 @@ Site de uma página para confeitarias que vendem por encomenda no WhatsApp. O me
 - `index.html` (raiz) e `vendas/`: a **página de venda** do serviço, com os exemplos, planos e dúvidas. Preços e WhatsApp são fictícios: troque no `index.html` (planos no meio do arquivo, `MEU_WHATSAPP` no final).
 - `modelo/`: o site modelo, com uma confeiteira **fictícia** (Ateliê da Bela Ramos).
   - `dados.js`: **o único arquivo que se edita** (nome, WhatsApp, cores, fontes, textos, cardápio, depoimentos, fotos).
-  - `index.html`, `style.css`, `site.js`: estrutura, visual e montagem da página. Não precisam ser editados.
+  - `index.html`, `style.css`, `site.js`: estrutura, visual e montagem da página. No `index.html` só se ajustam as linhas de prévia de link (passo 5 do guia).
   - `img/`: fotos em WebP com JPG de reserva, em 800 e 1600 px.
 - `ferramentas/preparar_fotos.py`: cria as 4 versões de cada foto que o site usa.
 - `demos/`: três confeitarias fictícias com estilos diferentes, para mostrar a clientes (veja `demos/README.md`).
