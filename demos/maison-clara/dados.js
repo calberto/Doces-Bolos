@@ -1,7 +1,7 @@
 // DEMONSTRAÇÃO com dados fictícios: doces finos, visual sóbrio.
 window.CONFEITARIA = {
   nome: "Maison Clara Doces Finos",
-  marca: { antes: "Maison", destaque: "Clara" },
+  marca: { antes: "Maison", destaque: "Clara", slogan: "doces finos" },
   saudacao: "Olá, Clara!",
   whatsapp: "5531900000002",
   telefone: "(31) 90000-0002",
@@ -12,21 +12,24 @@ window.CONFEITARIA = {
     fundo: "#faf7f2", fundoEscuro: "#e8e0d2", principal: "#d9c7a3", principalClaro: "#f1ebe0",
     destaque: "#9c7a3c", destaqueEscuro: "#7a5d2a", titulos: "#2f3a2f", texto: "#444a44"
   },
-  fontes: { titulos: "Playfair Display", texto: "Raleway" },
+  fontes: { logo: "Great Vibes", titulos: "Playfair Display", texto: "Raleway" },
   inicio: {
     selo: "Doces finos · casamentos e eventos",
-    titulo: "Doces que fazem parte da memória do seu evento",
+    titulo: "Doces que fazem parte",
+    tituloDestaque: "da memória do seu evento",
     texto: "Bombons, macarons e bolos feitos à mão com chocolate nobre e acabamento delicado, para casamentos, aniversários e celebrações especiais.",
     botao: "Solicitar orçamento",
+    nota: "Atendemos Belo Horizonte e região",
     imagem: { arquivo: "../../modelo/img/mesa-festa", alt: "Mesa com bolo decorado com flores, macarons, trufas e doces finos" }
   },
   sobre: {
-    titulo: "Sobre a Maison",
+    titulo: "Sobre a Maison,",
+    tituloDestaque: "feita à mão, peça por peça",
     texto: "A Clara é confeiteira formada em gastronomia e há dez anos assina mesas de doces para eventos. Cada peça é feita sob encomenda, em pequenas quantidades.",
     vantagens: [
-      { icone: "🍫", texto: "Chocolate belga e ingredientes selecionados" },
-      { icone: "🎀", texto: "Embalagens e forminhas na paleta do evento" },
-      { icone: "📋", texto: "Degustação para casamentos" }
+      { icone: "🍫", texto: "Chocolate belga" },
+      { icone: "🎀", texto: "Na paleta do evento" },
+      { icone: "🥂", texto: "Degustação para noivos" }
     ],
     imagem: { arquivo: "../../modelo/img/bolo-velas", alt: "Bolo decorado ao lado de macarons e trufas" }
   },
@@ -35,9 +38,10 @@ window.CONFEITARIA = {
     subtitulo: "Preços por quilo. Decoração personalizada sob consulta.",
     unidade: "/kg",
     bolos: [
-      { nome: "Pistache com frutas vermelhas", descricao: "Massa de pistache, creme de mascarpone e geleia artesanal.", preco: 185, destaque: "Assinatura da casa" },
-      { nome: "Chocolate 70%", descricao: "Massa úmida de cacau, ganache meio amargo e crocante de avelã.", preco: 165, destaque: "" },
-      { nome: "Limão siciliano", descricao: "Massa leve, curd de limão e merengue maçaricado.", preco: 155, destaque: "" }
+      { nome: "Pistache com frutas vermelhas", descricao: "Massa de pistache, creme de mascarpone e geleia artesanal.", preco: 185, destaque: "Assinatura da casa",
+        imagem: { arquivo: "../../modelo/img/mesa-festa", alt: "Bolo decorado com flores e frutas vermelhas" } },
+      { nome: "Chocolate 70%", descricao: "Massa úmida de cacau, ganache meio amargo e crocante de avelã.", preco: 165, destaque: "", icone: "🍫" },
+      { nome: "Limão siciliano", descricao: "Massa leve, curd de limão e merengue maçaricado.", preco: 155, destaque: "", icone: "🍋" }
     ],
     extrasTitulo: "Doces finos (cento)",
     extras: [

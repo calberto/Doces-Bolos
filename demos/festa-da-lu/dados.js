@@ -1,7 +1,7 @@
 // DEMONSTRAÇÃO com dados fictícios: festa infantil colorida.
 window.CONFEITARIA = {
   nome: "Doce Festa da Lu",
-  marca: { antes: "Doce Festa da", destaque: "Lu" },
+  marca: { antes: "Doce Festa", destaque: "da Lu", slogan: "bolos temáticos" },
   saudacao: "Oi, Lu!",
   whatsapp: "5521900000001",
   telefone: "(21) 90000-0001",
@@ -12,33 +12,37 @@ window.CONFEITARIA = {
     fundo: "#fffdf5", fundoEscuro: "#ffeeb8", principal: "#ffd84d", principalClaro: "#e6f6ff",
     destaque: "#2b8fd6", destaqueEscuro: "#1c6fb0", titulos: "#21345c", texto: "#3a4560"
   },
-  fontes: { titulos: "Baloo 2", texto: "Nunito" },
+  fontes: { logo: "Pacifico", titulos: "Baloo 2", texto: "Nunito" },
   inicio: {
     selo: "Bolos temáticos · festas infantis",
-    titulo: "O tema que seu filho ama, em forma de bolo",
+    titulo: "O tema que seu filho ama,",
+    tituloDestaque: "em forma de bolo!",
     texto: "Super-heróis, princesas, dinossauros ou o desenho do momento: a gente transforma o tema da festa em bolo e docinhos que as crianças não esquecem.",
-    botao: "Pedir orçamento no WhatsApp",
+    botao: "Pedir orçamento",
+    nota: "Entrega no local da festa em todo o Rio",
     imagem: { arquivo: "../../modelo/img/bolo-velas", alt: "Bolo de aniversário com confeitos coloridos e velinhas acesas" }
   },
   sobre: {
     titulo: "Prazer, eu sou a Lu!",
+    tituloDestaque: "Festa é comigo mesma.",
     texto: "Mãe de dois e apaixonada por festa. Comecei fazendo os bolos dos meus filhos e hoje faço a alegria de muitas crianças da cidade.",
     vantagens: [
-      { icone: "🦖", texto: "Qualquer tema, do clássico ao desenho mais novo" },
-      { icone: "🧁", texto: "Kits de docinhos combinando com o bolo" },
-      { icone: "🚗", texto: "Entrega no local da festa" }
+      { icone: "🦖", texto: "Qualquer tema" },
+      { icone: "🧁", texto: "Kits de docinhos" },
+      { icone: "🚗", texto: "Entrega na festa" }
     ],
     imagem: { arquivo: "../../modelo/img/mesa-festa", alt: "Mesa de festa com bolo, cupcakes, macarons e docinhos" }
   },
   cardapio: {
-    titulo: "Bolos temáticos",
+    titulo: "Os bolos que a criançada ama",
     subtitulo: "Preços por quilo, com decoração do tema inclusa.",
     unidade: "/kg",
     bolos: [
-      { nome: "Chocolate com brigadeiro", descricao: "O preferido da criançada, com granulado colorido.", preco: 98, destaque: "Mais pedido" },
-      { nome: "Baunilha com doce de leite", descricao: "Massa fofinha de baunilha com doce de leite cremoso.", preco: 98, destaque: "" },
-      { nome: "Ninho com Nutella", descricao: "Creme de leite Ninho com camada de Nutella.", preco: 125, destaque: "" },
-      { nome: "Morango com chantilly", descricao: "Massa branca, morangos frescos e chantilly.", preco: 112, destaque: "" }
+      { nome: "Chocolate com brigadeiro", descricao: "O preferido da criançada, com granulado colorido.", preco: 98, destaque: "Mais pedido",
+        imagem: { arquivo: "../../modelo/img/bolo-velas", alt: "Bolo de aniversário com velinhas" } },
+      { nome: "Baunilha com doce de leite", descricao: "Massa fofinha de baunilha com doce de leite cremoso.", preco: 98, destaque: "", icone: "🍰" },
+      { nome: "Ninho com Nutella", descricao: "Creme de leite Ninho com camada de Nutella.", preco: 125, destaque: "", icone: "🍫" },
+      { nome: "Morango com chantilly", descricao: "Massa branca, morangos frescos e chantilly.", preco: 112, destaque: "", icone: "🍓" }
     ],
     extrasTitulo: "Kits de festa",
     extras: [

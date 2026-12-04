@@ -63,8 +63,9 @@
 
   // ---------- Fontes ----------
   var f = D.fontes || {};
-  if (f.titulos || f.texto) {
+  if (f.titulos || f.texto || f.logo) {
     var familias = [];
+    if (f.logo) familias.push('family=' + encodeURIComponent(f.logo));
     if (f.titulos) familias.push('family=' + encodeURIComponent(f.titulos) + ':wght@500;600;700');
     if (f.texto && f.texto !== f.titulos) familias.push('family=' + encodeURIComponent(f.texto) + ':wght@400;600;700');
     var link = el('link');
@@ -73,6 +74,7 @@
     document.head.appendChild(link);
     if (f.titulos) raiz.setProperty('--fonte-titulos', '"' + f.titulos + '"');
     if (f.texto) raiz.setProperty('--fonte-texto', '"' + f.texto + '"');
+    if (f.logo) raiz.setProperty('--fonte-logo', '"' + f.logo + '"');
   }
 
   // ---------- Textos simples ----------
@@ -85,7 +87,10 @@
       return;
     }
     var v = pegar(campo);
-    if (v != null) e.textContent = v;
+    if (v != null && v !== '') { e.textContent = v; return; }
+    // Campo vazio: some com o elemento (ou com a linha inteira, no caso da nota)
+    var bloco = e.closest('.nota') || e;
+    bloco.hidden = true;
   });
 
   // ---------- Telefone ----------
@@ -95,10 +100,7 @@
   });
 
   // ---------- Fotos (WebP com JPG de reserva, 800 e 1600 px) ----------
-  document.querySelectorAll('[data-imagem]').forEach(function (pic) {
-    var img = pegar(pic.getAttribute('data-imagem'));
-    if (!img || !img.arquivo) { pic.remove(); return; }
-    var sizes = pic.getAttribute('data-sizes');
+  function montarFoto(pic, img, sizes, lazy) {
     var a = img.arquivo;
     var source = el('source');
     source.type = 'image/webp';
@@ -110,19 +112,24 @@
     i.sizes = sizes;
     i.width = 1600; i.height = 1200;
     i.alt = img.alt || '';
-    if (pic.hasAttribute('data-lazy')) i.loading = 'lazy';
+    if (lazy) i.loading = 'lazy';
     pic.appendChild(source);
     pic.appendChild(i);
+  }
+  document.querySelectorAll('[data-imagem]').forEach(function (pic) {
+    var img = pegar(pic.getAttribute('data-imagem'));
+    if (!img || !img.arquivo) { (pic.parentElement.classList.contains('sobre-foto') ? pic.parentElement : pic).remove(); return; }
+    montarFoto(pic, img, pic.getAttribute('data-sizes'), pic.hasAttribute('data-lazy'));
   });
 
   // ---------- Vantagens ----------
   var ulV = document.getElementById('lista-vantagens');
   ((D.sobre && D.sobre.vantagens) || []).forEach(function (v) {
     var li = el('li');
-    var ic = el('span', null, v.icone);
+    var ic = el('span', 'vantagem-icone', v.icone);
     ic.setAttribute('aria-hidden', 'true');
     li.appendChild(ic);
-    li.appendChild(document.createTextNode(' ' + v.texto));
+    li.appendChild(el('span', 'vantagem-texto', v.texto));
     ulV.appendChild(li);
   });
 
@@ -132,27 +139,37 @@
   (card.bolos || []).forEach(function (b) {
     var li = el('li', 'bolo' + (b.destaque ? ' destaque' : ''));
     if (b.destaque) li.appendChild(el('span', 'tag', b.destaque));
-    var info = el('div');
+    var foto = el('div', 'bolo-foto');
+    if (b.imagem && b.imagem.arquivo) {
+      var pic = el('picture');
+      montarFoto(pic, b.imagem, '(min-width: 900px) 30vw, (min-width: 640px) 45vw, 90vw', true);
+      foto.appendChild(pic);
+    } else {
+      // Sem foto: mostra um ícone até a confeiteira mandar a foto
+      foto.classList.add('sem-foto');
+      var ico = el('span', null, b.icone || '🎂');
+      ico.setAttribute('aria-hidden', 'true');
+      foto.appendChild(ico);
+    }
+    li.appendChild(foto);
+    var info = el('div', 'bolo-info');
     info.appendChild(el('h3', null, b.nome));
     if (b.descricao) info.appendChild(el('p', null, b.descricao));
     li.appendChild(info);
     var linha = el('div', 'preco-linha');
+    info.appendChild(linha);
     var preco = el('span', 'preco', reais(b.preco));
     if (card.unidade) preco.appendChild(el('small', null, card.unidade));
     linha.appendChild(preco);
     var pedir = el('a', 'pedir js-whats', 'Quero este');
     pedir.setAttribute('data-msg', 'Quero encomendar o bolo ' + b.nome + '.');
     linha.appendChild(pedir);
-    li.appendChild(linha);
     ulB.appendChild(li);
   });
 
   var ulE = document.getElementById('lista-extras');
   var extras = card.extras || [];
-  if (!extras.length) {
-    ulE.remove();
-    document.querySelector('.extras-titulo').remove();
-  }
+  if (!extras.length) document.querySelector('.extras-caixa').remove();
   extras.forEach(function (x) {
     var li = el('li');
     li.appendChild(el('span', null, x.nome));
@@ -188,6 +205,23 @@
     li.appendChild(s);
     olP.appendChild(li);
   });
+
+  // ---------- Menu do celular ----------
+  var botaoMenu = document.querySelector('.menu-botao');
+  var topo = document.querySelector('.topo');
+  if (botaoMenu) {
+    botaoMenu.addEventListener('click', function () {
+      var aberto = topo.classList.toggle('menu-aberto');
+      botaoMenu.setAttribute('aria-expanded', aberto);
+      botaoMenu.setAttribute('aria-label', aberto ? 'Fechar menu' : 'Abrir menu');
+    });
+    document.querySelectorAll('#menu a').forEach(function (a) {
+      a.addEventListener('click', function () {
+        topo.classList.remove('menu-aberto');
+        botaoMenu.setAttribute('aria-expanded', 'false');
+      });
+    });
+  }
 
   // ---------- Links do WhatsApp (por último, para pegar os botões criados acima) ----------
   document.querySelectorAll('.js-whats').forEach(function (a) {

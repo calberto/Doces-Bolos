@@ -9,13 +9,15 @@
   - whatsapp: só números, com 55 + DDD + número. Ex.: "5561983379485".
   - preco: número sem "R$". Ex.: 95 ou 9.5
   - destaque: deixe "" (vazio) para não mostrar a etiqueta no bolo.
+  - Qualquer texto deixado "" (vazio) some do site.
+  - Bolo sem foto: apague a linha "imagem" dele; aparece o "icone" no lugar.
   - imagem.arquivo: caminho SEM o final. O site procura 4 versões:
       arquivo-800.webp, arquivo-1600.webp, arquivo-800.jpg, arquivo-1600.jpg
 */
 window.CONFEITARIA = {
   // Identidade
   nome: "Ateliê da Bela Ramos",
-  marca: { antes: "Ateliê da", destaque: "Bela" },     // como aparece no topo
+  marca: { antes: "Ateliê", destaque: "da Bela", slogan: "bolos & doces" },  // logo no topo (2 linhas)
   saudacao: "Olá, Bela!",                               // início das mensagens no WhatsApp
 
   // Contato
@@ -29,25 +31,27 @@ window.CONFEITARIA = {
 
   // Cores (use códigos de cor, ex.: "#f7c6d4")
   cores: {
-    fundo: "#fff8ef",          // fundo geral da página
-    fundoEscuro: "#f6ead8",    // bordas suaves
-    principal: "#f7c6d4",      // cor da marca (faixas, selos)
-    principalClaro: "#fde6ec", // fundos claros de seção
-    destaque: "#d9467a",       // etiquetas, números, detalhes
-    destaqueEscuro: "#b8325f", // preços e links
-    titulos: "#4a2c2a",        // títulos e rodapé
-    texto: "#4a3a38"           // texto comum
+    fundo: "#fff7f8",          // fundo geral da página
+    fundoEscuro: "#f8dfe6",    // bordas suaves
+    principal: "#f9c9d6",      // mancha atrás da foto, bordas
+    principalClaro: "#fdebf0", // fundos claros de seção
+    destaque: "#e5487d",       // botões, logo, corações, etiquetas
+    destaqueEscuro: "#c5305f", // preços e links
+    titulos: "#2a1c22",        // títulos e rodapé
+    texto: "#5a4a50"           // texto comum
   },
 
   // Fontes do Google Fonts (nome exato da fonte)
-  fontes: { titulos: "Fredoka", texto: "Nunito" },
+  fontes: { logo: "Dancing Script", titulos: "Playfair Display", texto: "Nunito" },
 
   // Primeira dobra
   inicio: {
-    selo: "Confeitaria de bairro · feito em casa",
-    titulo: "O bolo que faz a festa do seu pequeno",
-    texto: "Bolos e doces caseiros, feitos sob encomenda com ingredientes frescos e muito carinho, para o aniversário ficar do jeitinho que vocês sonharam.",
-    botao: "Encomendar pelo WhatsApp",
+    selo: "Bolos e doces artesanais",
+    titulo: "Momentos especiais",
+    tituloDestaque: "merecem doces únicos!",          // parte do título em cor de destaque
+    texto: "Bolos e doces feitos sob encomenda, com ingredientes frescos e muito carinho, para a sua festa ficar do jeitinho que você sonhou.",
+    botao: "Peça pelo WhatsApp",
+    nota: "Entregamos em toda a zona sul de São Paulo",  // linha pequena abaixo do botão
     imagem: {
       arquivo: "img/bolo-velas",
       alt: "Bolo de aniversário com cobertura creme, confeitos rosa e amarelos e velinhas acesas, ao lado de macarons e trufas"
@@ -55,12 +59,13 @@ window.CONFEITARIA = {
   },
 
   sobre: {
-    titulo: "Oi, eu sou a Bela!",
-    texto: "Faço bolos e doces aqui no bairro para as festas das famílias da vizinhança. Cada encomenda é feita para a sua data, nada fica pronto na prateleira.",
-    vantagens: [
-      { icone: "🎂", texto: "Feito sob encomenda, sempre fresquinho" },
-      { icone: "🎨", texto: "Cores e decoração combinando com o tema da festa" },
-      { icone: "💬", texto: "Atendimento direto comigo pelo WhatsApp" }
+    titulo: "Muito mais que bolos,",
+    tituloDestaque: "criamos memórias afetivas!",
+    texto: "Sou a Bela, confeiteira há 8 anos. Cada bolo é feito à mão, para a sua data, nada fica pronto na prateleira. Do primeiro aninho ao casamento, eu adoço os momentos mais importantes da sua família.",
+    vantagens: [  // use textos curtos (até 4 palavras)
+      { icone: "🎂", texto: "Feito sob encomenda" },
+      { icone: "🎨", texto: "Decoração do seu tema" },
+      { icone: "🍓", texto: "Ingredientes frescos" }
     ],
     imagem: {
       arquivo: "img/mesa-festa",
@@ -69,16 +74,18 @@ window.CONFEITARIA = {
   },
 
   cardapio: {
-    titulo: "Cardápio de bolos",
+    titulo: "Nossos bolos mais pedidos",
     subtitulo: "Preços por quilo. Toque em \"Quero este\" para pedir direto pelo WhatsApp.",
     unidade: "/kg",
     bolos: [
-      { nome: "Brigadeiro", descricao: "Massa de chocolate, recheio de brigadeiro cremoso e granulado belga.", preco: 95, destaque: "" },
-      { nome: "Ninho com morango", descricao: "Massa branca, creme de leite Ninho e morangos frescos.", preco: 110, destaque: "Mais pedido" },
-      { nome: "Chantininho com frutas vermelhas", descricao: "Massa branca, creme de baunilha, morangos e mirtilos, com flores de chantininho coloridas.", preco: 115, destaque: "" },
-      { nome: "Prestígio", descricao: "Massa de chocolate com recheio de coco cremoso e ganache.", preco: 100, destaque: "" },
-      { nome: "Red velvet", descricao: "Massa aveludada vermelha com recheio de cream cheese.", preco: 120, destaque: "" },
-      { nome: "Cenoura com chocolate", descricao: "O clássico da vovó, com cobertura generosa de chocolate.", preco: 85, destaque: "" }
+      { nome: "Ninho com morango", descricao: "Massa branca, creme de leite Ninho e morangos frescos.", preco: 110, destaque: "Mais pedido",
+        imagem: { arquivo: "img/bolo-velas", alt: "Bolo de aniversário confeitado com velinhas acesas" } },
+      { nome: "Chantininho com frutas vermelhas", descricao: "Massa branca, creme de baunilha, morangos e mirtilos, com flores de chantininho coloridas.", preco: 115, destaque: "",
+        imagem: { arquivo: "img/mesa-festa", alt: "Bolo com flores de chantininho, morangos e mirtilos" } },
+      { nome: "Brigadeiro", descricao: "Massa de chocolate, recheio de brigadeiro cremoso e granulado belga.", preco: 95, destaque: "", icone: "🍫" },
+      { nome: "Prestígio", descricao: "Massa de chocolate com recheio de coco cremoso e ganache.", preco: 100, destaque: "", icone: "🥥" },
+      { nome: "Red velvet", descricao: "Massa aveludada vermelha com recheio de cream cheese.", preco: 120, destaque: "", icone: "❤️" },
+      { nome: "Cenoura com chocolate", descricao: "O clássico da vovó, com cobertura generosa de chocolate.", preco: 85, destaque: "", icone: "🥕" }
     ],
     extrasTitulo: "Para completar a mesa",
     extras: [
@@ -90,7 +97,7 @@ window.CONFEITARIA = {
   },
 
   depoimentos: {
-    titulo: "Quem já fez festa com a Bela",
+    titulo: "Quem provou, amou",
     lista: [
       { texto: "O bolo de Ninho com morango sumiu em dez minutos! As crianças amaram e os adultos pediram o contato.", nome: "Mariana", detalhe: "mãe da Alice (5 anos)" },
       { texto: "Mandei a foto do tema e ela acertou nas cores. Entregou certinho no horário combinado.", nome: "Rafael", detalhe: "pai do Theo (3 anos)" },
