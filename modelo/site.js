@@ -102,6 +102,16 @@
   // ---------- Fotos (WebP com JPG de reserva, 800 e 1600 px) ----------
   function montarFoto(pic, img, sizes, lazy) {
     var a = img.arquivo;
+    // Versão em arquivo único (fotos embutidas): usa só a foto de 800 px em WebP
+    var embutidas = window.FOTOS_EMBUTIDAS;
+    if (embutidas) {
+      var unica = el('img');
+      unica.src = embutidas[a + '-800.webp'] || (a + '-800.webp');
+      unica.width = 1600; unica.height = 1200;
+      unica.alt = img.alt || '';
+      pic.appendChild(unica);
+      return;
+    }
     var source = el('source');
     source.type = 'image/webp';
     source.srcset = a + '-800.webp 800w, ' + a + '-1600.webp 1600w';

@@ -9,6 +9,7 @@ Site de uma página para confeitarias que vendem por encomenda no WhatsApp. O me
   - `index.html`, `style.css`, `site.js`: estrutura, visual e montagem da página. No `index.html` só se ajustam as linhas de prévia de link (passo 5 do guia).
   - `img/`: fotos em WebP com JPG de reserva, em 800 e 1600 px.
 - `ferramentas/preparar_fotos.py`: cria as 4 versões de cada foto que o site usa.
+- `ferramentas/gerar_arquivo_unico.py`: junta tudo (visual, dados e fotos) num só `.html` para mandar por WhatsApp ou e-mail. Mandar só o `index.html` não funciona, porque ele depende dos outros arquivos da pasta.
 - `demos/`: três confeitarias fictícias com estilos diferentes, para mostrar a clientes (veja `demos/README.md`).
 
 ## Criar o site de uma nova cliente

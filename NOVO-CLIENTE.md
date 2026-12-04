@@ -79,7 +79,13 @@ Abra o `index.html` no navegador e confira:
 - [ ] No celular (ou com a tela do navegador estreita) tudo cabe sem rolar para o lado
 - [ ] Nenhum texto de exemplo esquecido ("Bela", "Lu", "90000")
 
-Mande prints ou o link de prévia para a cliente e faça os ajustes combinados no plano.
+Para mostrar à cliente antes de publicar, gere um arquivo único e mande pelo WhatsApp (o `index.html` sozinho não leva o visual nem as fotos):
+
+```bash
+python ferramentas/gerar_arquivo_unico.py doces-da-maria/index.html previa-doces-da-maria.html
+```
+
+Faça os ajustes combinados no plano.
 
 ## 7. Publicar de graça no GitHub Pages
 
