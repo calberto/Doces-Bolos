@@ -77,7 +77,7 @@ Abra o `index.html` no navegador e confira:
 - [ ] Clique em "Quero este" de um bolo: abre o WhatsApp **dela** com a mensagem certa
 - [ ] Fotos aparecem e não estão cortadas em lugar ruim
 - [ ] No celular (ou com a tela do navegador estreita) tudo cabe sem rolar para o lado
-- [ ] Nenhum texto de exemplo esquecido ("Bela", "Lu", "90000")
+- [ ] Nenhum texto de exemplo esquecido ("Jacy", "Lu", "90000", "98337")
 
 Para mostrar à cliente antes de publicar, gere um arquivo único e mande pelo WhatsApp (o `index.html` sozinho não leva o visual nem as fotos):
 
