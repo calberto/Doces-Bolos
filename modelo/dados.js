@@ -3,7 +3,8 @@
   ====================
   Este é o ÚNICO arquivo que você precisa editar para criar o site de uma nova cliente.
   Troque os textos entre aspas, mantendo as vírgulas e chaves no lugar.
-  Os dados abaixo são FICTÍCIOS (confeiteira de exemplo).
+  Exemplo: Doces da Jacy Figueiredo, que deu a ideia do projeto.
+  Sabores, preços e depoimentos ainda são de exemplo: confirme antes de usar.
 
   Dicas:
   - whatsapp: só números, com 55 + DDD + número. Ex.: "5561983379485".
@@ -16,18 +17,18 @@
 */
 window.CONFEITARIA = {
   // Identidade
-  nome: "Ateliê da Bela Ramos",
-  marca: { antes: "Ateliê", destaque: "da Bela", slogan: "bolos & doces" },  // logo no topo (2 linhas)
-  saudacao: "Olá, Bela!",                               // início das mensagens no WhatsApp
+  nome: "Doces da Jacy Figueiredo",
+  marca: { antes: "Doces", destaque: "da Jacy", slogan: "Jacy Figueiredo" },  // logo no topo (2 linhas)
+  saudacao: "Olá, Jacy!",                               // início das mensagens no WhatsApp
 
   // Contato
-  whatsapp: "5511900000000",
-  telefone: "(11) 90000-0000",                          // como aparece escrito no site
-  cidade: "São Paulo, SP",
+  whatsapp: "5561983379485",
+  telefone: "(61) 98337-9485",                          // como aparece escrito no site
+  cidade: "Brasília, DF",
 
   // Google e compartilhamento
-  tituloPagina: "Ateliê da Bela Ramos | Bolos para festas infantis",
-  descricao: "Bolos e doces caseiros para o aniversário do seu filho. Encomende pelo WhatsApp.",
+  tituloPagina: "Doces da Jacy Figueiredo | Bolos e doces para festas",
+  descricao: "Bolos e doces artesanais feitos sob encomenda pela Jacy Figueiredo. Encomende pelo WhatsApp.",
 
   // Cores (use códigos de cor, ex.: "#f7c6d4")
   cores: {
@@ -51,7 +52,7 @@ window.CONFEITARIA = {
     tituloDestaque: "merecem doces únicos!",          // parte do título em cor de destaque
     texto: "Bolos e doces feitos sob encomenda, com ingredientes frescos e muito carinho, para a sua festa ficar do jeitinho que você sonhou.",
     botao: "Peça pelo WhatsApp",
-    nota: "Entregamos em toda a zona sul de São Paulo",  // linha pequena abaixo do botão
+    nota: "Encomendas em Brasília, direto com a Jacy",  // linha pequena abaixo do botão
     imagem: {
       arquivo: "img/bolo-velas",
       alt: "Bolo de aniversário com cobertura creme, confeitos rosa e amarelos e velinhas acesas, ao lado de macarons e trufas"
@@ -61,7 +62,7 @@ window.CONFEITARIA = {
   sobre: {
     titulo: "Muito mais que bolos,",
     tituloDestaque: "criamos memórias afetivas!",
-    texto: "Sou a Bela, confeiteira há 8 anos. Cada bolo é feito à mão, para a sua data, nada fica pronto na prateleira. Do primeiro aninho ao casamento, eu adoço os momentos mais importantes da sua família.",
+    texto: "Sou a Jacy Figueiredo. Cada bolo é feito à mão, para a sua data, nada fica pronto na prateleira. Do primeiro aninho ao casamento, eu adoço os momentos mais importantes da sua família.",
     vantagens: [  // use textos curtos (até 4 palavras)
       { icone: "🎂", texto: "Feito sob encomenda" },
       { icone: "🎨", texto: "Decoração do seu tema" },
